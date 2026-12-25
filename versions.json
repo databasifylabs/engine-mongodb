@@ -3,22 +3,22 @@
   "sdk": "1.0.0",
   "go": {
     "image": "golang",
-    "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "tag": "1.27.5-trixie",
+    "digest": "sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50"
   },
   "images": {
     "mongodb-9.0": {
       "engine": "mongodb",
       "line": "9.0",
-      "release": "9.0.8",
+      "release": "9.0.9",
       "base": {
         "image": "mongo",
-        "tag": "9.0.8",
-        "digest": "sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f"
+        "tag": "9.0.9",
+        "digest": "sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5"
       },
       "packages": {
         "iproute2": "6.19.0-1ubuntu1.1",
-        "curl": "8.18.0-1ubuntu2.8"
+        "curl": "8.18.0-1ubuntu2.9"
       },
       "sources": {
         "pbm": {
@@ -34,15 +34,15 @@
     "mongodb-7.0": {
       "engine": "mongodb",
       "line": "7.0",
-      "release": "7.0.48",
+      "release": "7.0.50",
       "base": {
         "image": "mongo",
-        "tag": "7.0.48",
-        "digest": "sha256:41e8195b2791692695e1dc9bd21cd51d0a3af05fff8ace9304a5c1acf94f1ae1"
+        "tag": "7.0.50",
+        "digest": "sha256:2e7d41a1f44c2298ee549ab9be485f1e09fc80864b39d55b2a738d7bd8651208"
       },
       "packages": {
         "iproute2": "5.15.0-1ubuntu2.2",
-        "curl": "7.81.0-1ubuntu1.30"
+        "curl": "7.81.0-1ubuntu1.32"
       },
       "sources": {
         "pbm": {
@@ -58,15 +58,15 @@
     "mongodb-8.0": {
       "engine": "mongodb",
       "line": "8.0",
-      "release": "8.0.38",
+      "release": "8.0.40",
       "base": {
         "image": "mongo",
-        "tag": "8.0.38",
-        "digest": "sha256:479e85ced54ffb8a40dade1dcde2da2a9ae858515b9415e9cc54bfb8f0575d01"
+        "tag": "8.0.40",
+        "digest": "sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c"
       },
       "packages": {
         "iproute2": "6.1.0-1ubuntu6.4",
-        "curl": "8.5.0-2ubuntu10.16"
+        "curl": "8.5.0-2ubuntu10.17"
       },
       "sources": {
         "pbm": {
